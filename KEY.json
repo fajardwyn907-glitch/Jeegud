@@ -1,0 +1,46 @@
+{
+  "showDialog": true,
+  "title": "🔥 JEEGOOD 🔥",
+  "description": "Please login to continue using this app.",
+  "button": "LOGIN",
+  "toast": "✅ Successfully Logged In!",
+  "renewUrl": "https://t.me/dp_mods",
+  "devices": [
+    {
+      "device_id": "591a2a49ce8ca4dc",
+      "username": "dpmods",
+      "password": "12345",
+      "expire_date": "2025-10-20"
+    },
+    {
+      "device_id": "abcdef9876543210",
+      "username": "demo",
+      "password": "demo123",
+      "expire_date": "2026-04-15"
+    },
+    {
+      "device_id": "testdevice11223344",
+      "username": "user",
+      "password": "pass",
+      "expire_date": "2026-06-01"
+    },
+    {
+      "device_id": "testdevice1233455",
+      "username": "user",
+      "password": "pass",
+      "expire_date": "2026-07-05"
+    },
+    {
+      "device_id": "testdevice1123344",
+      "username": "user",
+      "password": "pass",
+      "expire_date": "2026-08-05"
+    },
+    {
+      "device_id": "testdevice12234",
+      "username": "user",
+      "password": "pass",
+      "expire_date": "2026-09-02"
+    },  
+  ]
+}
